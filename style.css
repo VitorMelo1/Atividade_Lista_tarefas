@@ -1,0 +1,131 @@
+:root {
+    --cor-fundo: #f4f4f4;
+    --cor-texto: #333;
+    --cor-header: #007bff;
+    --cor-header-texto: white;
+    --cor-botao-adicionar: #28a745;
+    --cor-botao-adicionar-hover: #1e7e34;
+    --cor-botao-remover: #dc3545;
+    --cor-botao-remover-hover: #c82333;
+    --cor-botao-concluir: #ffc107;
+    --cor-botao-concluir-hover: #e0a800;
+    --cor-texto-concluido: #777;
+    --cor-erro: #dc3545;
+    --cor-footer-texto: #777;
+    --cor-bordo: #ccc;
+    --cor-bordo-bottom: #eee;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: white;
+}
+
+body {
+    width: 50%;
+    height: 100vh;
+    margin: 0 auto;
+    background: var(--cor-fundo);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header {
+    background-color: var(--cor-header);
+    color: var(--cor-header-texto);
+    width: 100%;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+main {
+    background-color: white;
+    width: 50%;
+    padding: 2rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.284);
+    border-radius: 10px;
+}
+
+#adicionar-tarefa {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#nova-tarefa {
+    border: 1px solid var(--cor-bordo);
+    padding: 5px;
+    outline: none;
+    border-radius: 5px;
+}
+
+#nova-tarefa::placeholder {
+    color: var(--cor-bordo);
+}
+
+#btn-adicionar {
+    background-color: var(--cor-botao-adicionar);
+    color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.tarefa {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+}
+.tarefa{
+    margin: 10px 0;
+}
+.concluida {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.btn-concluir {
+    background-color: #ffc107;
+    color: black;
+    padding: 5px 15px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.btn-excluir {
+    background-color: #c82333;
+    color: #ffffff;
+    padding: 5px 15px;
+    border: none;
+    cursor: pointer;
+     border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem 0;
+    color: var(--cor-footer-texto);
+    font-size: 0.875rem;
+    width: 100%;
+    border-top: 1px solid var(--cor-bordo-bottom);
+    margin-top: 2rem;
+}
+
+
+@media (max-width: 37.5rem) {
+
+    /* 600px */
+    main {
+        margin: 0;
+    }
+}
